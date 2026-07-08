@@ -4,9 +4,9 @@
   <name>Kurin HAR Tweaks</name>
   <author>DePaWSiT</author>
   <modIconPath IgnoreIfNoMatchingField="True">ModIcon/POWERRoundIcon</modIconPath>
-  <description>Contains tweaks for Kurin HAR. 
+  <description>Contains tweaks for Kurin HAR.
 Tweaks can be applied and made through the mod settings menu for this mod.</description>
-  <modVersion>1.11</modVersion>
+  <modVersion>1.12</modVersion>
   <supportedVersions>
     <li>1.6</li>
   </supportedVersions>
@@ -25,6 +25,7 @@ Tweaks can be applied and made through the mod settings menu for this mod.</desc
   </modDependencies>
   <loadAfter>
     <li>Seioch.Kurin.HAR</li>
+    <li>imranfish.xmlextensions</li>
   </loadAfter>
   <incompatibleWith>
     <li>DePaWSiT.KurinWeaponTweaks</li>
