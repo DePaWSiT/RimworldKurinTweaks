@@ -197,6 +197,15 @@
               <li>Kurin_Hand_Tailoring_Bench_Large</li>
             </value>
           </Operation>
+
+          <!-- Make recipes workable -->
+          <Operation Class="PatchOperationAdd">
+            <xpath>Defs/WorkGiverDef[defName="DoBillsMakeApparel"]/fixedBillGiverDefs</xpath>
+            <value>
+              <li>Kurin_Hand_Tailoring_Bench_Small</li>
+              <li>Kurin_Hand_Tailoring_Bench_Large</li>
+            </value>
+          </Operation>
         </caseTrue>
       </Operation>
     </apply>
