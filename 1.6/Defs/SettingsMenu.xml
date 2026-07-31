@@ -26,6 +26,18 @@
             <padLeft>24</padLeft>
             <settings>
               <li Class="XmlExtensions.Setting.Checkbox">
+                <key>DePaWSiTKurinWeaponSoundFixToggle</key>
+                <label>Replace some kurin gun sounds</label>
+                <defaultValue>false</defaultValue>
+              </li>
+              <li Class="XmlExtensions.Setting.Text">
+                <text>Some of the gun sounds appear to be broken such as the shotgun, rifles and sniper.\nThis replaces them for the pump shotgun, assault rifle, and sniper from the base game</text>
+                <color>(163,177,188)</color>
+              </li>
+              <li Class="XmlExtensions.Setting.GapLine">
+                <spacing>8</spacing>
+              </li>
+              <li Class="XmlExtensions.Setting.Checkbox">
                 <key>DePaWSiTKurinWeaponConfigToggle</key>
                 <label>Apply 'Deadly weapon tweaks' config</label>
                 <defaultValue>false</defaultValue>

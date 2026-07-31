@@ -5,8 +5,10 @@
     <keys>
       <li>DePaWSiTKurinFixGunsmithingRequirementToggle</li>
       <li>DePaWSiTKurinWeaponConfigToggle</li>
+      <li>DePaWSiTKurinWeaponSoundFixToggle</li>
     </keys>
     <defaultValues>
+      <li>false</li>
       <li>false</li>
       <li>false</li>
     </defaultValues>
@@ -31,6 +33,11 @@
             <li Operation="Safe" XPathLocal="warmupTime">
               <warmupTime Operation="Replace">2.60</warmupTime>
               <range Operation="Replace">41</range>
+            </li>
+          </verbs>
+          <verbs Condition="{DePaWSiTKurinWeaponSoundFixToggle}" Operation="Safe">
+            <li Operation="Safe" XPathLocal="soundCast">
+              <soundCast Operation="Replace">Shot_SniperRifle</soundCast>
             </li>
           </verbs>
           <recipeMaker Condition="{DePaWSiTKurinFixGunsmithingRequirementToggle}" Operation="Safe">

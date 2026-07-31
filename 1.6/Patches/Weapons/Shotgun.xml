@@ -5,8 +5,10 @@
     <keys>
       <li>DePaWSiTKurinFixGunsmithingRequirementToggle</li>
       <li>DePaWSiTKurinWeaponConfigToggle</li>
+      <li>DePaWSiTKurinWeaponSoundFixToggle</li>
     </keys>
     <defaultValues>
+      <li>false</li>
       <li>false</li>
       <li>false</li>
     </defaultValues>
@@ -29,6 +31,11 @@
               <pelletCount Operation="Remove"></pelletCount>
               <ticksBetweenBurstShots Operation="Add">0</ticksBetweenBurstShots>
               <burstShotCount Operation="Add">7</burstShotCount>
+            </li>
+          </verbs>
+          <verbs Condition="{DePaWSiTKurinWeaponSoundFixToggle}" Operation="Safe">
+            <li Operation="Safe" XPathLocal="soundCast">
+              <soundCast Operation="Replace">Shot_Shotgun</soundCast>
             </li>
           </verbs>
           <costList Condition="{DePaWSiTKurinWeaponConfigToggle}" Operation="Safe">

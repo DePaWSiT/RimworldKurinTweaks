@@ -5,8 +5,10 @@
     <keys>
       <li>DePaWSiTKurinFixGunsmithingRequirementToggle</li>
       <li>DePaWSiTKurinWeaponConfigToggle</li>
+      <li>DePaWSiTKurinWeaponSoundFixToggle</li>
     </keys>
     <defaultValues>
+      <li>false</li>
       <li>false</li>
       <li>false</li>
     </defaultValues>
@@ -35,6 +37,11 @@
               <burstShotCount Operation="Replace">3</burstShotCount>
               <range Operation="Replace">25</range>
               <defaultProjectile Operation="Replace">Kurin_Bullet_Carbine</defaultProjectile>
+            </li>
+          </verbs>
+          <verbs Condition="{DePaWSiTKurinWeaponSoundFixToggle}" Operation="Safe">
+            <li Operation="Safe" XPathLocal="soundCast">
+              <soundCast Operation="Replace">Shot_AssaultRifle</soundCast>
             </li>
           </verbs>
           <costList Condition="{DePaWSiTKurinWeaponConfigToggle}" Operation="Safe">

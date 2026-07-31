@@ -5,10 +5,12 @@
     <keys>
       <li>DePaWSiTKurinFixGunsmithingRequirementToggle</li>
       <li>DePaWSiTKurinWeaponConfigToggle</li>
+			<li>DePaWSiTKurinWeaponSoundFixToggle</li>
     </keys>
     <defaultValues>
       <li>false</li>
       <li>false</li>
+			<li>false</li>
     </defaultValues>
     <apply>
       <Operation Class="XmlExtensions.HybridPatch">
@@ -33,6 +35,11 @@
               <warmupTime Operation="Replace">1.00</warmupTime>
               <ticksBetweenBurstShots Operation="Replace">8</ticksBetweenBurstShots>
               <burstShotCount Operation="Replace">2</burstShotCount>
+            </li>
+          </verbs>
+          <verbs Condition="{DePaWSiTKurinWeaponSoundFixToggle}" Operation="Safe">
+            <li Operation="Safe" XPathLocal="soundCast">
+              <soundCast Operation="Replace">Shot_AssaultRifle</soundCast>
             </li>
           </verbs>
         </value>
