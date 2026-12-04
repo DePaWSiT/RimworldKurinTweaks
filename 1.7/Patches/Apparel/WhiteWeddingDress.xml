@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="XmlExtensions.UseSettings">
+    <modId>DePaWSiT.Kurin.ConfigTweaks</modId>
+    <keys>
+      <li>DePaWSiTKurinWWDSocialImpact</li>
+      <li>DePaWSiTKurinWWDTradeImprovement</li>
+    </keys>
+    <defaultValues>
+      <li>0.4</li>
+      <li>0.25</li>
+    </defaultValues>
+    <apply>
+      <Operation Class="XmlExtensions.HybridPatch">
+        <xpath>Defs/ThingDef[defName = "Kurin_OnSkin_Wedding_Dress_White"]</xpath>
+        <value>
+          <equippedStatOffsets Operation="Safe">
+            <SocialImpact Operation="Replace">{DePaWSiTKurinWWDSocialImpact}</SocialImpact>
+            <TradePriceImprovement Operation="Replace">{DePaWSiTKurinWWDTradeImprovement}</TradePriceImprovement>
+          </equippedStatOffsets>
+        </value>
+      </Operation>
+    </apply>
+  </Operation>
+</Patch>

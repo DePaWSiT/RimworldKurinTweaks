@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="XmlExtensions.UseSettings">
+    <modId>DePaWSiT.Kurin.ConfigTweaks</modId>
+    <keys>
+      <li>DePaWSiTKurinOpenShoulderNegAbility</li>
+    </keys>
+    <defaultValues>
+      <li>0.1</li>
+    </defaultValues>
+    <apply>
+      <Operation Class="XmlExtensions.HybridPatch">
+        <xpath>Defs/ThingDef[defName = "Kurin_OnSkin_Open_Shoulder_Knit"]</xpath>
+        <value>
+          <equippedStatOffsets Operation="Safe">
+            <NegotiationAbility Operation="Replace">{DePaWSiTKurinOpenShoulderNegAbility}</NegotiationAbility>
+          </equippedStatOffsets>
+        </value>
+      </Operation>
+    </apply>
+  </Operation>
+</Patch>

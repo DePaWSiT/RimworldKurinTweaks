@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="XmlExtensions.UseSettings">
+    <modId>DePaWSiT.Kurin.ConfigTweaks</modId>
+    <keys>
+      <li>DePaWSiTKurinHotPantsPlantSpeed</li>
+    </keys>
+    <defaultValues>
+      <li>0</li>
+    </defaultValues>
+    <apply>
+      <Operation Class="XmlExtensions.HybridPatch">
+        <xpath>Defs/ThingDef[defName = "Kurin_OnSkin_Hot_Pants"]</xpath>
+        <value>
+          <equippedStatOffsets Operation="Safe">
+            <PlantWorkSpeed Operation="Add">{DePaWSiTKurinHotPantsPlantSpeed}</PlantWorkSpeed>
+          </equippedStatOffsets>
+        </value>
+      </Operation>
+    </apply>
+  </Operation>
+</Patch>

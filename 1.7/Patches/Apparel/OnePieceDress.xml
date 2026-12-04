@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="XmlExtensions.UseSettings">
+    <modId>DePaWSiT.Kurin.ConfigTweaks</modId>
+    <keys>
+      <li>DePaWSiTKurinOnePieceDressTradeImprovement</li>
+    </keys>
+    <defaultValues>
+      <li>0.1</li>
+    </defaultValues>
+    <apply>
+      <Operation Class="XmlExtensions.HybridPatch">
+        <xpath>Defs/ThingDef[defName = "Kurin_OnSkin_One_Piece_Dress"]</xpath>
+        <value>
+          <equippedStatOffsets Operation="Safe">
+            <TradePriceImprovement Operation="Replace">{DePaWSiTKurinOnePieceDressTradeImprovement}</TradePriceImprovement>
+          </equippedStatOffsets>
+        </value>
+      </Operation>
+    </apply>
+  </Operation>
+</Patch>

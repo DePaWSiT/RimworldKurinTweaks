@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="XmlExtensions.UseSettings">
+    <modId>DePaWSiT.Kurin.ConfigTweaks</modId>
+    <keys>
+      <li>DePaWSiTKurinPajamasRestMultiplier</li>
+    </keys>
+    <defaultValues>
+      <li>0.1</li>
+    </defaultValues>
+    <apply>
+      <Operation Class="XmlExtensions.HybridPatch">
+        <xpath>Defs/ThingDef[defName = "Kurin_OnSkin_PajamasA"]</xpath>
+        <value>
+          <equippedStatOffsets Operation="Safe">
+            <RestRateMultiplier Operation="Replace">{DePaWSiTKurinPajamasRestMultiplier}</RestRateMultiplier>
+          </equippedStatOffsets>
+        </value>
+      </Operation>
+      <Operation Class="XmlExtensions.HybridPatch">
+        <xpath>Defs/ThingDef[defName = "Kurin_OnSkin_PajamasB"]</xpath>
+        <value>
+          <equippedStatOffsets Operation="Safe">
+            <RestRateMultiplier Operation="Replace">{DePaWSiTKurinPajamasRestMultiplier}</RestRateMultiplier>
+          </equippedStatOffsets>
+        </value>
+      </Operation>
+      <Operation Class="XmlExtensions.HybridPatch">
+        <xpath>Defs/ThingDef[defName = "Kurin_OnSkin_PajamasC"]</xpath>
+        <value>
+          <equippedStatOffsets Operation="Safe">
+            <RestRateMultiplier Operation="Replace">{DePaWSiTKurinPajamasRestMultiplier}</RestRateMultiplier>
+          </equippedStatOffsets>
+        </value>
+      </Operation>
+    </apply>
+  </Operation>
+</Patch>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="XmlExtensions.UseSettings">
+    <modId>DePaWSiT.Kurin.ConfigTweaks</modId>
+    <keys>
+      <li>DePaWSiTKurinHoodieCarryingCapacity</li>
+    </keys>
+    <defaultValues>
+      <li>0</li>
+    </defaultValues>
+    <apply>
+      <Operation Class="XmlExtensions.HybridPatch">
+        <xpath>Defs/ThingDef[defName = "Kurin_OnSkin_Hoodie"]</xpath>
+        <value>
+          <equippedStatOffsets Operation="Safe">
+            <CarryingCapacity Operation="Add">{DePaWSiTKurinHoodieCarryingCapacity}</CarryingCapacity>
+          </equippedStatOffsets>
+        </value>
+      </Operation>
+    </apply>
+  </Operation>
+</Patch>
