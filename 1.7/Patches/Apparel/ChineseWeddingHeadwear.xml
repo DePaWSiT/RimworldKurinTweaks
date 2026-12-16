@@ -8,7 +8,6 @@
       <li>DePaWSiTKurinCWHMeleeHit</li>
       <li>DePaWSiTKurinCWHMeleeDodge</li>
       <li>DePaWSiTKurinCWHMovespeed</li>
-      <li>DePaWSiTKurinMetalApparelAtMachiningTable</li>
     </keys>
     <defaultValues>
       <li>0.20</li>
@@ -16,7 +15,6 @@
       <li>1.0</li>
       <li>2.0</li>
       <li>0.1</li>
-      <li>false</li>
     </defaultValues>
     <apply>
       <Operation Class="XmlExtensions.HybridPatch">
@@ -31,11 +29,6 @@
             <MeleeDodgeChance Operation="Replace">{DePaWSiTKurinCWHMeleeDodge}</MeleeDodgeChance>
             <MoveSpeed Operation="Replace">{DePaWSiTKurinCWHMovespeed}</MoveSpeed>
           </equippedStatOffsets>
-          <recipeMaker Condition="{DePaWSiTKurinMetalApparelAtMachiningTable}" Operation="Safe">
-            <recipeUsers Inherit="False" Operation="Safe">
-              <li Operation="Add">TableMachining</li>
-            </recipeUsers>
-          </recipeMaker>
         </value>
       </Operation>
     </apply>

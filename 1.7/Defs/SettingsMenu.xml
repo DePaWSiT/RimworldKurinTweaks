@@ -37,18 +37,6 @@
               <li Class="XmlExtensions.Setting.GapLine">
                 <spacing>8</spacing>
               </li>
-              <li Class="XmlExtensions.Setting.Checkbox">
-                <key>DePaWSiTKurinWeaponConfigToggle</key>
-                <label>Apply 'Deadly weapon tweaks' config</label>
-                <defaultValue>false</defaultValue>
-              </li>
-              <li Class="XmlExtensions.Setting.Text">
-                <text>Guns shoot faster, harder, and have more armor pen</text>
-                <color>(163,177,188)</color>
-              </li>
-              <li Class="XmlExtensions.Setting.GapLine">
-                <spacing>8</spacing>
-              </li>
               <li Class="XmlExtensions.Setting.Text">
                 <text>Sword</text>
                 <font>Small</font>
@@ -746,9 +734,9 @@
               <li Class="XmlExtensions.Setting.GapLine">
                 <spacing>8</spacing>
               </li>
-              <!-- Traditional luxury dress -->
+              <!-- White wedding dress -->
               <li Class="XmlExtensions.Setting.Text">
-                <text>Traditional Luxury Dress</text>
+                <text>White Wedding Dress</text>
                 <anchor>Middle</anchor>
                 <font>Small</font>
               </li>
@@ -808,7 +796,7 @@
                 <defaultValue>12000</defaultValue>
               </li>
               <li Class="XmlExtensions.Setting.Text">
-                <text>Set the amount of work needed to create this item.\nFormula: value / 60 = work (default 12000). for reference the flak vest has a default of 8000</text>
+                <text>Set the amount of work needed to create this item.\nFormula: value / 60 = work (default 12000). for reference the flak vest has a default of 9000</text>
                 <color>(163,177,188)</color>
               </li>
               <li Class="XmlExtensions.Setting.GapLine">

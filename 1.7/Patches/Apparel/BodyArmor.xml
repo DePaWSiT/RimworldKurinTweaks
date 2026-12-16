@@ -7,12 +7,14 @@
       <li>DePaWSiTKurinBodyArmorStuffRating</li>
       <li>DePaWSiTKurinMetalApparelAtMachiningTable</li>
       <li>DePaWSiTKurinBodyArmorToAdvancedCombatToggle</li>
+      <li>DePaWSiTKurinBodyArmorWorkToMake</li>
     </keys>
     <defaultValues>
       <li>false</li>
       <li>1.00</li>
       <li>false</li>
       <li>false</li>
+      <li>1200</li>
     </defaultValues>
     <apply>
       <Operation Class="XmlExtensions.HybridPatch">
@@ -20,6 +22,7 @@
         <value>
           <statBases Operation="Safe">
             <StuffEffectMultiplierArmor Operation="Replace">{DePaWSiTKurinBodyArmorStuffRating}</StuffEffectMultiplierArmor>
+            <WorkToMake Operation="Replace">{DePaWSiTKurinBodyArmorWorkToMake}</WorkToMake>
           </statBases>
           <recipeMaker Condition="{DePaWSiTKurinRemoveSmithingFromT2Toggle}" Operation="Safe">
             <researchPrerequisites Operation="Safe">
